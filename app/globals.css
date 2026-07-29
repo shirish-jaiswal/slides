@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Presentation canvas helper */
+.slide-frame {
+  background: white;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.08);
+  border-radius: 6px;
+  overflow: hidden;
+}

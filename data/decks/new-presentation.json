@@ -1,0 +1,15 @@
+{
+  "id": "new-presentation",
+  "name": "New Presentation - 1",
+  "slides": [
+    {
+      "id": "s_0xci717",
+      "layoutId": "first-slide",
+      "values": {
+        "Title": "ddf",
+        "presenter": "df"
+      }
+    }
+  ],
+  "updatedAt": "2026-07-29T16:37:47.488Z"
+}
